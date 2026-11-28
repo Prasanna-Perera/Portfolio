@@ -1,49 +1,76 @@
 /* ==========================================================================
-   1. PROFILE PHOTO COMMENT SLOT
+   1. PROFILE PHOTO
    ========================================================================== */
-const PROFILE_PHOTO_URL = ""; // <-- ඔයාගේ Photo Link එක මෙතන දාන්න (උදා: "assets/me.png" හෝ "https://...")
+const PROFILE_PHOTO_URL = "assets/Transparent Portrait Cutout of a Confident Man-2.png";
 
 /* ==========================================================================
-   2. SOCIAL MEDIA, BINANCE & EMAIL LINKS
+   2. SOCIAL PROFILES, BINANCE & EMAIL
    ========================================================================== */
 const SOCIAL_LINKS = {
-  github: "https://github.com/Prasanna-Perera",
-  linkedin: "https://www.linkedin.com/in/prasanna-perera-a4352a20a?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
-  instagram: "https://www.instagram.com/___praza._.boy___?lqvp=MXBlbTltaGM5c3drOQ%3D%3D&utm_source=qr",
-  facebook: "https://www.facebook.com/share/1Fbq9PSURD/?mibextid=wwXIfr",
-  youtube: "", // <-- YouTube Link එක මෙතන දාන්න
-  tiktok: "https://www.tiktok.com/@prasannamadhuranga?_r=1&_t=ZS-9BmDCi3oFsO",
-  twitter: "https://x.com/praza_boy?s=11",
-  binance: "https://account.binance.com/register?registerChannel=user_center&ref=512157875",
-  email: "prasannamadhuranga16@gmail.com"
+  github: {
+    label: "GitHub Profile",
+    url: "https://github.com/Prasanna-Perera"
+  },
+  linkedin: {
+    label: "LinkedIn Profile",
+    url: "https://www.linkedin.com/in/prasanna-perera-a4352a20a?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+  },
+  instagram: {
+    label: "Instagram Profile",
+    url: "https://www.instagram.com/___praza._.boy___?lqvp=MXBlbTltaGM5c3drOQ%3D%3D&utm_source=qr"
+  },
+  facebook: {
+    label: "Facebook Profile",
+    url: "https://www.facebook.com/share/1Fbq9PSURD/?mibextid=wwXIfr"
+  },
+  youtube: {
+    label: "YouTube Channel",
+    url: ""
+  },
+  tiktok: {
+    label: "TikTok Profile",
+    url: "https://www.tiktok.com/@prasannamadhuranga?_r=1&_t=ZS-9BmDCi3oFsO"
+  },
+  twitter: {
+    label: "X Profile",
+    url: "https://x.com/praza_boy?s=11"
+  },
+  binance: {
+    label: "Binance Profile",
+    url: "https://account.binance.com/register?registerChannel=user_center&ref=512157875"
+  },
+  email: {
+    label: "Send Email",
+    address: "prasannamadhuranga16@gmail.com"
+  }
 };
 
 /* ==========================================================================
-   3. GITHUB REPOSITORY SLOTS (01–08 Populated, 09–10 Reserved for Later)
+   3. GITHUB REPOSITORY SLOTS
    ========================================================================== */
 const GITHUB_REPOS_10 = [
   { name: "Weather-App", url: "https://github.com/Prasanna-Perera/Weather-App" },
   { name: "DEFENCE-SYSTEM", url: "https://github.com/Prasanna-Perera/DEFENCE-SYSTEM" },
-  { name: "epic-media", url: "https://github.com/Prasanna-Perera/epic-media" },
+  { name: "Epic-Media", url: "https://github.com/Prasanna-Perera/Epic-Media" },
   { name: "PRF-Final", url: "https://github.com/Prasanna-Perera/PRF-Final" },
-  { name: "Repository 05", url: "https://github.com/Prasanna-Perera" },
-  { name: "Repository 06", url: "https://github.com/Prasanna-Perera" },
-  { name: "Repository 07", url: "https://github.com/Prasanna-Perera" },
-  { name: "Repository 08", url: "https://github.com/Prasanna-Perera" },
-  { name: "Repository 09", url: "" },
-  { name: "Repository 10", url: "" }
+  { name: "GitHub Repository 05", url: "https://github.com/Prasanna-Perera" },
+  { name: "GitHub Repository 06", url: "https://github.com/Prasanna-Perera" },
+  { name: "GitHub Repository 07", url: "https://github.com/Prasanna-Perera" },
+  { name: "GitHub Repository 08", url: "https://github.com/Prasanna-Perera" },
+  { name: "GitHub Repository 09", url: "" },
+  { name: "GitHub Repository 10", url: "" }
 ];
 
 /* ==========================================================================
-   4. 5 PROJECTS DATA (Box 01 = Weather App + Boxes 02–05)
+   4. 5 PROJECTS DATA
    ========================================================================== */
 const PROJECTS_DATA = [
   {
     id: 1,
     category: "dev",
     title: "Weather App",
-    summary: "Live weather web app deployed on GitHub Pages showing real-time weather details.",
-    readme: "# Weather App\n\n- Live Demo: https://prasanna-perera.github.io/Weather-App/\n- Repository: https://github.com/Prasanna-Perera/Weather-App\n- Interactive forecast interface built for quick weather checks.",
+    summary: "Interactive weather web application displaying real-time weather conditions and forecast details.",
+    readme: "# Weather App\n\nLive weather interface built with HTML, CSS, and JavaScript to view current weather information cleanly.",
     stack: ["HTML", "CSS", "JavaScript", "Weather API"],
     repoUrl: "https://github.com/Prasanna-Perera/Weather-App",
     demoUrl: "https://prasanna-perera.github.io/Weather-App/"
@@ -52,29 +79,29 @@ const PROJECTS_DATA = [
     id: 2,
     category: "dev",
     title: "DEFENCE-SYSTEM",
-    summary: "System/security software project hosted on GitHub — add live demo link when ready.",
-    readme: "# DEFENCE-SYSTEM\n\n- Repository: https://github.com/Prasanna-Perera/DEFENCE-SYSTEM\n- Update this README and summary with specific modules, features, and run steps.",
-    stack: ["Software", "Security", "GitHub"],
+    summary: "Security and system defense project focused on structured logic and protection workflows.",
+    readme: "# DEFENCE-SYSTEM\n\nSystem & security project repository. Add specific module notes and setup steps as needed.",
+    stack: ["Software", "Security", "System Logic"],
     repoUrl: "https://github.com/Prasanna-Perera/DEFENCE-SYSTEM",
     demoUrl: ""
   },
   {
     id: 3,
     category: "creative",
-    title: "epic-media",
-    summary: "Media & creative project repository — add short notes and demo link when available.",
-    readme: "# epic-media\n\n- Repository: https://github.com/Prasanna-Perera/epic-media\n- Add media tools, assets, and production details here.",
-    stack: ["Media", "Creative", "GitHub"],
-    repoUrl: "https://github.com/Prasanna-Perera/epic-media",
+    title: "Epic-Media",
+    summary: "Media production and creative workflow project built for visual and broadcast media tasks.",
+    readme: "# Epic-Media\n\nMedia & creative production repository. Add production notes and media tools here.",
+    stack: ["Media", "Production", "Creative"],
+    repoUrl: "https://github.com/Prasanna-Perera/Epic-Media",
     demoUrl: ""
   },
   {
     id: 4,
     category: "dev",
     title: "PRF-Final",
-    summary: "Programming Fundamentals final project build & implementation on GitHub.",
-    readme: "# PRF-Final\n\n- Repository: https://github.com/Prasanna-Perera/PRF-Final\n- Add program logic, features, and usage instructions here.",
-    stack: ["Programming", "Logic", "GitHub"],
+    summary: "Programming Fundamentals final project implementing core logic and structured programming.",
+    readme: "# PRF-Final\n\nProgramming Fundamentals final project build and source structure.",
+    stack: ["Programming", "Core Logic", "Software"],
     repoUrl: "https://github.com/Prasanna-Perera/PRF-Final",
     demoUrl: ""
   },
@@ -82,8 +109,8 @@ const PROJECTS_DATA = [
     id: 5,
     category: "creative",
     title: "Project 05 — Upcoming Build",
-    summary: "Reserved slot for your next software, AI, audio, or media release.",
-    readme: "# Project 05\n\n- Add title, summary, stack, repoUrl, and demoUrl when ready.",
+    summary: "Upcoming build slot for software, AI, audio, or media work.",
+    readme: "# Project 05\n\nUpcoming project slot ready for title, summary, repository, and live demo details.",
     stack: ["Web", "AI / Media", "Tools"],
     repoUrl: "",
     demoUrl: ""
@@ -269,50 +296,48 @@ nodeTabs.forEach((tab) => {
 });
 
 /* ==========================================================================
-   9. PROFILE PHOTO, SOCIAL LINKS & 10 REPO SLOTS RENDERING
+   9. PROFILE PHOTO, SOCIAL PROFILES & REPO SLOTS RENDERING
    ========================================================================== */
 const profilePhoto = document.getElementById("profilePhoto");
-if (PROFILE_PHOTO_URL.trim() !== "") {
-  profilePhoto.src = PROFILE_PHOTO_URL.trim();
+if (PROFILE_PHOTO_URL && PROFILE_PHOTO_URL.trim() !== "") {
+  profilePhoto.src = PROFILE_PHOTO_URL.trim().replace(/\\/g, "/");
   profilePhoto.classList.add("has-photo");
 }
 
-function bindLink(elId, labelId, url, placeholderText) {
+function bindProfileLink(elId, labelId, item) {
   const el = document.getElementById(elId);
   const label = document.getElementById(labelId);
-  if (!el || !label) return;
-  if (url && url.trim() !== "") {
-    el.href = url.trim();
-    label.textContent = url.trim();
+  if (!el || !label || !item) return;
+
+  label.textContent = item.label;
+  if (item.url && item.url.trim() !== "") {
+    el.href = item.url.trim();
+    el.removeAttribute("aria-disabled");
   } else {
     el.href = "#contact";
-    label.textContent = placeholderText;
+    el.setAttribute("aria-disabled", "true");
   }
 }
 
-bindLink("githubProfileLink", "githubProfileLabel", SOCIAL_LINKS.github, "Add GitHub URL");
-bindLink("linkedinLink", "linkedinLabel", SOCIAL_LINKS.linkedin, "Add LinkedIn URL");
-bindLink("instagramLink", "instagramLabel", SOCIAL_LINKS.instagram, "Add Instagram URL");
-bindLink("facebookLink", "facebookLabel", SOCIAL_LINKS.facebook, "Add Facebook URL");
-bindLink("youtubeLink", "youtubeLabel", SOCIAL_LINKS.youtube, "Add YouTube URL");
-bindLink("tiktokLink", "tiktokLabel", SOCIAL_LINKS.tiktok, "Add TikTok URL");
-bindLink("twitterLink", "twitterLabel", SOCIAL_LINKS.twitter, "Add Twitter/X URL");
-bindLink("binanceLink", "binanceLabel", SOCIAL_LINKS.binance, "Add Binance URL");
+bindProfileLink("githubProfileLink", "githubProfileLabel", SOCIAL_LINKS.github);
+bindProfileLink("linkedinLink", "linkedinLabel", SOCIAL_LINKS.linkedin);
+bindProfileLink("instagramLink", "instagramLabel", SOCIAL_LINKS.instagram);
+bindProfileLink("facebookLink", "facebookLabel", SOCIAL_LINKS.facebook);
+bindProfileLink("youtubeLink", "youtubeLabel", SOCIAL_LINKS.youtube);
+bindProfileLink("tiktokLink", "tiktokLabel", SOCIAL_LINKS.tiktok);
+bindProfileLink("twitterLink", "twitterLabel", SOCIAL_LINKS.twitter);
+bindProfileLink("binanceLink", "binanceLabel", SOCIAL_LINKS.binance);
 
 const emailLink = document.getElementById("emailLink");
 const emailLabel = document.getElementById("emailLabel");
-if (SOCIAL_LINKS.email && SOCIAL_LINKS.email.trim() !== "") {
-  const cleanEmail = SOCIAL_LINKS.email.trim();
+if (emailLink && emailLabel && SOCIAL_LINKS.email && SOCIAL_LINKS.email.address) {
+  const cleanEmail = SOCIAL_LINKS.email.address.trim();
   const defaultSub = encodeURIComponent("Portfolio Inquiry — Prasanna Perera");
   const defaultBody = encodeURIComponent("Hello Prasanna,\n\nI would like to connect regarding...");
   emailLink.href = `mailto:${cleanEmail}?subject=${defaultSub}&body=${defaultBody}`;
-  emailLabel.textContent = cleanEmail;
-} else {
-  emailLink.href = "#contact";
-  emailLabel.textContent = "Add Email Address";
+  emailLabel.textContent = SOCIAL_LINKS.email.label || "Send Email";
 }
 
-// Render 10 GitHub Repository Slots
 const repoSlotsGrid = document.getElementById("repoSlotsGrid");
 GITHUB_REPOS_10.slice(0, 10).forEach((repo, index) => {
   const hasUrl = repo.url && repo.url.trim() !== "";
@@ -326,7 +351,7 @@ GITHUB_REPOS_10.slice(0, 10).forEach((repo, index) => {
   const slotNum = String(index + 1).padStart(2, "0");
   a.innerHTML = `
     <strong>${slotNum}. ${repo.name}</strong>
-    <small>${hasUrl ? repo.url.trim() : "Reserved slot (add URL later)"}</small>
+    <small>${hasUrl ? "Open Repository" : "Upcoming"}</small>
   `;
   repoSlotsGrid.appendChild(a);
 });
@@ -421,16 +446,16 @@ function renderProjects(filter = "all") {
       </div>
       <div class="project-actions">
         <button type="button" class="btn btn-glass btn-sm readme-btn">View README</button>
-        <a
-          href="${hasRepo ? proj.repoUrl.trim() : "#projects"}"
-          ${hasRepo ? 'target="_blank" rel="noopener noreferrer"' : ""}
-          class="btn btn-glass btn-sm"
-        >${hasRepo ? "GitHub Repo" : "Add Repo Link"}</a>
-        <a
-          href="${hasDemo ? proj.demoUrl.trim() : "#projects"}"
-          ${hasDemo ? 'target="_blank" rel="noopener noreferrer"' : ""}
-          class="btn btn-primary btn-sm"
-        >${hasDemo ? "Live Demo" : "Add Demo Link"}</a>
+        ${
+          hasRepo
+            ? `<a href="${proj.repoUrl.trim()}" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-sm">GitHub Repo</a>`
+            : ""
+        }
+        ${
+          hasDemo
+            ? `<a href="${proj.demoUrl.trim()}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>`
+            : ""
+        }
       </div>
     `;
 
@@ -467,7 +492,7 @@ function buildBriefText() {
 
 inquiryForm.addEventListener("submit", (e) => {
   e.preventDefault();
-  const targetEmail = (SOCIAL_LINKS.email || "").trim();
+  const targetEmail = (SOCIAL_LINKS.email && SOCIAL_LINKS.email.address ? SOCIAL_LINKS.email.address : "").trim();
   const subject = encodeURIComponent(`Portfolio Inquiry — ${document.getElementById("inquiryScope").value}`);
   const body = encodeURIComponent(buildBriefText());
 
@@ -475,7 +500,7 @@ inquiryForm.addEventListener("submit", (e) => {
     window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
     inquiryStatus.textContent = "OPENED MAIL CLIENT";
   } else {
-    inquiryStatus.textContent = "ADD EMAIL IN SOCIAL_LINKS.email";
+    inquiryStatus.textContent = "EMAIL NOT SET";
   }
 });
 
