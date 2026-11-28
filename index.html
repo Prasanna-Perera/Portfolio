@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prasanna Perera Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-orb orb-3"></div>
+  <div class="bg-grid"></div>
+  <div class="scanline-overlay" aria-hidden="true"></div>
+
+  <header class="glass-nav">
+    <div class="nav-container">
+      <a href="#hero" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">🥷</span>
+        <span class="brand-text">
+          <strong>PRAZA</strong>
+          <small>Prasanna Perera</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#architecture">Systems</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Work</a>
+        <a href="#awards">Awards</a>
+        <a href="#contact">Connect</a>
+      </nav>
+
+      <div class="theme-controls">
+        <div class="mode-pills" role="group" aria-label="Theme Mode">
+          <button class="mode-btn active" data-mode="dark" title="Dark Mode">Dark</button>
+          <button class="mode-btn" data-mode="light" title="Light Mode">Light</button>
+          <button class="mode-btn" data-mode="brown" title="Dark Brown Mode">Brown</button>
+        </div>
+
+        <label class="color-picker-wrap" title="Pick your custom accent color">
+          <span>Accent</span>
+          <input type="color" id="customAccentPicker" value="#ff6a00" />
+        </label>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content glass-card tilt-card">
+          <div class="hud-topbar">
+            <span class="badge-pill">
+              <span class="dot"></span>
+              <span>SYS // MULTI-DISCIPLINARY PORTFOLIO</span>
+            </span>
+            <span class="mono-tag">STATUS: ONLINE // READY</span>
+          </div>
+
+          <p class="hero-kicker mono-tag">00 — CREATIVE ENGINEER / AUDIO &amp; MEDIA / HUMAN BEHAVIOR</p>
+
+          <h1 class="hero-title">
+            <span class="gradient-name">Prasanna Perera</span>
+          </h1>
+
+          <p class="hero-roles">
+            <span class="mono-prompt">&gt;_</span>
+            <span id="typingRole">Software Engineering Undergraduate &amp; Full-Stack Developer</span>
+          </p>
+
+          <p class="hero-sub">
+            Software Engineering, Cybersecurity, IT &amp; Networking • Music Production &amp; Studio/Live Mix &amp; Mastering •
+            Media Direction, Announcing, Sports Commentary &amp; Dubbing • Psychology &amp; Counseling
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Work ↗</a>
+            <a href="#architecture" class="btn btn-glass">System Nodes ↓</a>
+            <a href="#contact" class="btn btn-glass">Links &amp; Contact</a>
+          </div>
+
+          <div class="telemetry-strip">
+            <div class="telemetry-cell">
+              <span class="mono-tag">DOMAIN_01</span>
+              <strong>Software &amp; Cyber/IT</strong>
+            </div>
+            <div class="telemetry-cell">
+              <span class="mono-tag">DOMAIN_02</span>
+              <strong>Audio &amp; Media Ops</strong>
+            </div>
+            <div class="telemetry-cell">
+              <span class="mono-tag">DOMAIN_03</span>
+              <strong>Psychology &amp; Voice</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- PROFILE PHOTO SLOT -->
+        <div class="hero-visual">
+          <div class="photo-frame glass-card tilt-card">
+            <div class="frame-corners" aria-hidden="true"></div>
+            <img
+              id="profilePhoto"
+              src="assets/Transparent Portrait Cutout of a Confident Man-2.png"
+              alt="Prasanna Perera"
+              class="profile-img has-photo"
+            />
+            <div class="photo-placeholder" id="photoPlaceholder">
+              <div class="placeholder-icon">✦</div>
+              <p><strong>Prasanna Perera</strong></p>
+            </div>
+            <div class="photo-tag mono-tag">NODE // IDENTITY VERIFIED</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 — MULTI-DOMAIN SYSTEM ARCHITECTURE & INTERACTIVE NODE INSPECTOR -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">01 — CAPABILITY ARCHITECTURE</span>
+          <h2>Different disciplines. One integrated mind.</h2>
+          <p class="section-desc">Inspect how engineering, security, audio/media, and human psychology connect.</p>
+        </div>
+
+        <div class="arch-layout">
+          <div class="glass-card node-selector-panel tilt-card">
+            <div class="panel-header">
+              <span class="mono-tag">SYSTEM NODES // SELECT TO INSPECT</span>
+              <span class="node-counter mono-tag" id="activeNodeCode">NODE_01 / 04</span>
+            </div>
+
+            <div class="node-tabs" id="nodeTabs">
+              <button type="button" class="node-tab active" data-node="0">
+                <span class="mono-tag">01</span>
+                <strong>Engineering, Cyber, IT &amp; Net</strong>
+              </button>
+              <button type="button" class="node-tab" data-node="1">
+                <span class="mono-tag">02</span>
+                <strong>Music &amp; Mix/Mastering</strong>
+              </button>
+              <button type="button" class="node-tab" data-node="2">
+                <span class="mono-tag">03</span>
+                <strong>Media, Voice &amp; Direction</strong>
+              </button>
+              <button type="button" class="node-tab" data-node="3">
+                <span class="mono-tag">04</span>
+                <strong>Psychology &amp; Counseling</strong>
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card node-detail-panel tilt-card" id="nodeDetailCard">
+            <div class="node-detail-top">
+              <span class="badge-pill mono-tag" id="nodeBadge">CORE STACK // ENGINEERING</span>
+              <span class="mono-tag" id="nodeStatus">STATUS: ACTIVE</span>
+            </div>
+            <h3 id="nodeTitle">Software Engineering, Databases, Cybersecurity, IT &amp; Networking</h3>
+            <p id="nodeSummary">
+              Building software and web applications, managing relational databases, and applying practical
+              knowledge across cybersecurity, IT infrastructure, and computer networking.
+            </p>
+            <ul class="node-bullets" id="nodeBullets">
+              <li>Full-Stack &amp; Software Engineering workflows</li>
+              <li>Database design, querying &amp; data handling</li>
+              <li>Cybersecurity awareness, IT troubleshooting &amp; networking</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 — ABOUT SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">02 — ABOUT</span>
+          <h2>Who Is Prasanna Perera?</h2>
+        </div>
+
+        <div class="glass-card about-card tilt-card">
+          <p>
+            I am <strong>Prasanna Perera</strong> — a multi-disciplinary builder bridging
+            <strong>Software Engineering</strong>, <strong>Cybersecurity, IT &amp; Networking</strong>,
+            <strong>Music Production &amp; Live/Studio Mix &amp; Mastering</strong>, and <strong>Media Direction,
+            Announcing, Sports Commentary &amp; Dubbing</strong>.
+          </p>
+          <p>
+            Alongside technical systems and media production, I bring backgrounds in <strong>Psychology</strong>,
+            working as a <strong>Counselor</strong> and <strong>Dubbing Artist</strong>, with formal training across
+            media, music, and education. Whether architecting applications and databases, mixing/mastering tracks,
+            directing/producing media, or guiding people through counseling, I turn complex ideas into real, working results.
+          </p>
+
+          <div class="highlights-row">
+            <div class="mini-stat">
+              <span class="mono-tag">HUMAN INSIGHT</span>
+              <strong>Psychology &amp; Counselor</strong>
+              <span>Human behavior &amp; guidance</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mono-tag">VOICE &amp; STAGE</span>
+              <strong>Dubbing &amp; Voice</strong>
+              <span>Announcing, commentary &amp; character voice</span>
+            </div>
+            <div class="mini-stat">
+              <span class="mono-tag">SYSTEMS &amp; CRAFT</span>
+              <strong>Tech &amp; Media</strong>
+              <span>Code, security, audio &amp; film production</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — EDUCATION & INSTITUTIONS SECTION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">03 — EDUCATION</span>
+          <h2>Institutions &amp; Academic Journey</h2>
+        </div>
+
+        <div class="cards-grid edu-grid">
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 01</span>
+            <h3>iCET Institute</h3>
+            <p>Institute of Computer Engineering Technology.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 02</span>
+            <h3>NextGen Campus</h3>
+            <p>Higher education &amp; technology studies.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 03</span>
+            <h3>SLBC <br>(Sri Lanka Broadcasting Corporation)</h3>
+            <p>Sri Lanka Broadcasting Corporation — radio &amp; broadcast media training/experience.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 04</span>
+            <h3>SLTC <br>(Sri Lanka Rupavahini Corporation)</h3>
+            <p>Sri Lanka Rupavahini Corporation — television &amp; visual media exposure.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 05</span>
+            <h3>LTRA <br>(Lanka Television &amp; Radio Academy)</h3>
+            <p>Television, radio, announcing &amp; media academy training.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 06</span>
+            <h3>Lanka Bible College</h3>
+            <p>Academic &amp; value-based studies.</p>
+          </article>
+
+          <article class="glass-card info-card featured-edu tilt-card">
+            <span class="mono-tag card-idx">INST // 07 </span>
+            <h3>Bhatkhande Sangit Vidyapith, Lucknow</h3>
+            <p>Visharad music examination &amp; classical music qualification.</p>
+          </article>
+
+          <article class="glass-card info-card tilt-card">
+            <span class="mono-tag card-idx">INST // 08</span>
+            <h3>WTC - Colombo <br>(World Trade Center)</h3>
+            <p>Fort / Colombo commercial hub exposure exploring Port City details and data analysis workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 — SKILLS & TOOLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">04 — SKILLS &amp; TOOLS</span>
+          <h2>Languages, Audio, Media &amp; Tech Stack</h2>
+          <p class="section-desc">Balanced across Software/IT, Audio/Music, Media/Design &amp; AI tools.</p>
+        </div>
+
+        <div class="cards-grid skills-grid">
+          <div class="glass-card skill-box tilt-card">
+            <span class="mono-tag card-idx">STACK // 01</span>
+            <h3>💻 Programming &amp; Databases</h3>
+            <div class="chip-list">
+              <span class="chip">Java</span>
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Python</span>
+              <span class="chip">Database Handling</span>
+              <span class="chip">Cybersecurity</span>
+              <span class="chip">IT</span>
+              <span class="chip">Networking</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card">
+            <span class="mono-tag card-idx">STACK // 02</span>
+            <h3>🎵 Music &amp; Audio Engineering</h3>
+            <div class="chip-list">
+              <span class="chip">Cubase</span>
+              <span class="chip">Pro Tools</span>
+              <span class="chip">FL Studio</span>
+              <span class="chip">Suno AI</span>
+              <span class="chip">BandLab</span>
+              <span class="chip">Logic Pro</span>
+              <span class="chip">Ableton</span>
+              <span class="chip">Melody Studio</span>
+              <span class="chip">Prism</span>
+              <span class="chip">Studio &amp; Live Mix/Mastering</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card">
+            <span class="mono-tag card-idx">STACK // 03</span>
+            <h3>🎬 Media, Design, IDEs &amp; AI</h3>
+            <div class="chip-list">
+              <span class="chip">Photoshop</span>
+              <span class="chip">Premiere Pro</span>
+              <span class="chip">After Effects</span>
+              <span class="chip">Illustrator</span>
+              <span class="chip">OBS</span>
+              <span class="chip">NetBeans</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">Geany</span>
+              <span class="chip">Word</span>
+              <span class="chip">PowerPoint</span>
+              <span class="chip">Excel</span>
+              <span class="chip">Access</span>
+              <span class="chip">AI Music &amp; Productivity Tools</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head flex-head">
+          <div>
+            <span class="section-tag mono-tag">05 — SELECTED WORK</span>
+            <h2>Featured Projects &amp; Live Demos</h2>
+            <p class="section-desc">Selected builds, repositories, live demos &amp; README notes.</p>
+          </div>
+
+          <div class="filter-tabs" role="group" aria-label="Filter Projects">
+            <button type="button" class="filter-btn active" data-filter="all">All (5)</button>
+            <button type="button" class="filter-btn" data-filter="dev">Software &amp; Apps</button>
+            <button type="button" class="filter-btn" data-filter="creative">AI &amp; Media</button>
+          </div>
+        </div>
+
+        <div class="cards-grid projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 06 — AWARDS SECTION -->
+    <section id="awards" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">06 — AWARDS</span>
+          <h2>All-Island Achievements</h2>
+        </div>
+
+        <div class="cards-grid awards-grid">
+          <article class="glass-card award-card tilt-card">
+            <span class="award-badge mono-tag">1ST PLACE • 2017 – 2019</span>
+            <h3>All-Island Solo Flute Playing</h3>
+            <p>Won 1st Place every year from 2017 to 2019 in All-Island Solo Flute competitions.</p>
+          </article>
+
+          <article class="glass-card award-card tilt-card">
+            <span class="award-badge mono-tag">1ST PLACE • ALL-ISLAND</span>
+            <h3>All-Island Group Performance</h3>
+            <p>Secured 1st Place in All-Island group performance competitions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 — GITHUB REPOSITORIES + SOCIAL LINKS + EMAIL + DIRECT BRIEF -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag mono-tag">07 — REPOSITORIES, LINKS &amp; INQUIRY</span>
+          <h2>GitHub Repositories, Socials &amp; Email</h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="glass-card contact-card tilt-card">
+            <span class="mono-tag card-idx">CHANNELS // SOCIAL &amp; MAIL</span>
+            <h3>Social Profiles &amp; Email</h3>
+
+            <div class="social-links-list">
+              <a href="#" id="githubProfileLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>GitHub Profile</span>
+                <small id="githubProfileLabel">GitHub Profile</small>
+              </a>
+
+              <a href="#" id="linkedinLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>LinkedIn Profile</span>
+                <small id="linkedinLabel">LinkedIn Profile</small>
+              </a>
+
+              <a href="#" id="instagramLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>Instagram Profile</span>
+                <small id="instagramLabel">Instagram Profile</small>
+              </a>
+
+              <a href="#" id="facebookLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>Facebook Profile</span>
+                <small id="facebookLabel">Facebook Profile</small>
+              </a>
+
+              <a href="#" id="youtubeLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>YouTube Channel</span>
+                <small id="youtubeLabel">YouTube Channel</small>
+              </a>
+
+              <a href="#" id="tiktokLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>TikTok Profile</span>
+                <small id="tiktokLabel">TikTok Profile</small>
+              </a>
+
+              <a href="#" id="twitterLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>X Profile</span>
+                <small id="twitterLabel">X Profile</small>
+              </a>
+
+              <a href="#" id="binanceLink" target="_blank" rel="noopener noreferrer" class="social-item">
+                <span>Binance</span>
+                <small id="binanceLabel">Binance</small>
+              </a>
+
+              <a href="mailto:prasannamadhuranga16@gmail.com" id="emailLink" class="social-item email-item">
+                <span>Email</span>
+                <small id="emailLabel">Send Email</small>
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-card repos-card tilt-card">
+            <span class="mono-tag card-idx">GIT_INDEX // REPOSITORIES</span>
+            <h3>GitHub Repositories</h3>
+            <div class="repo-slots-grid" id="repoSlotsGrid"></div>
+          </div>
+        </div>
+
+        <div class="glass-card inquiry-card tilt-card">
+          <div class="inquiry-head">
+            <div>
+              <span class="mono-tag card-idx">DISPATCH // QUICK BRIEF</span>
+              <h3>Start a conversation</h3>
+            </div>
+            <span class="mono-tag" id="inquiryStatus">READY</span>
+          </div>
+
+          <form id="inquiryForm" class="inquiry-form">
+            <div class="form-row">
+              <input type="text" id="senderName" placeholder="Your Name" required />
+              <input type="email" id="senderEmail" placeholder="Your Email" required />
+              <select id="inquiryScope">
+                <option value="Software / Web / Database">Software / Web / Database</option>
+                <option value="Cybersecurity / IT / Networking">Cybersecurity / IT / Networking</option>
+                <option value="Music Production / Mix & Mastering">Music Production / Mix &amp; Mastering</option>
+                <option value="Media / Announcing / Dubbing">Media / Announcing / Dubbing</option>
+                <option value="Counseling / Consultation">Counseling / Consultation</option>
+              </select>
+            </div>
+            <textarea id="inquiryMessage" rows="3" placeholder="Tell me about your project, timeline, or collaboration idea..." required></textarea>
+            <div class="inquiry-actions">
+              <button type="submit" class="btn btn-primary">Send via Email Client ↗</button>
+              <button type="button" id="copyBriefBtn" class="btn btn-glass">Copy Brief Summary</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="readmeModal" aria-hidden="true">
+    <div class="modal-box glass-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Project README</h3>
+        <button class="modal-close" id="modalClose" aria-label="Close README">✕</button>
+      </div>
+      <div class="modal-body" id="modalReadmeContent"></div>
+      <div class="modal-footer">
+        <a href="#" id="modalRepoBtn" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub Repo</a>
+        <a href="#" id="modalDemoBtn" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><strong>Prasanna Perera</strong> <span class="mono-tag">// SYSTEM PORTFOLIO</span></p>
+      <p class="mono-tag">Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
